@@ -51,9 +51,9 @@ touch src/d1/x
 
 ```
 
+## BASH
 
-```
-touch a.txt # 644
+### Substitutions
 
-
-```
+- Command substitution: `$(command --parms)`
+- arithmetic: `$(( 2 + 3 ))`
